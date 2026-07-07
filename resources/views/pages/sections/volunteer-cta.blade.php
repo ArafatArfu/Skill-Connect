@@ -1,12 +1,23 @@
 <section class="w-full px-4 py-10 sm:px-6 lg:px-8" id="volunteer">
+    @php
+        $volunteerImage = App\Models\SiteSetting::where('key', 'volunteer_image')->value('value');
+    @endphp
     <div class="mx-auto max-w-7xl overflow-hidden rounded-3xl bg-rose-50">
         <div class="grid items-center gap-6 lg:grid-cols-2">
             <div class="flex justify-center p-6 lg:justify-start lg:pl-10">
-                <img
-                    src="https://csspicker.dev/api/image/?q=volunteers+team&image_type=illustration"
-                    alt="Volunteer team illustration"
-                    class="h-64 w-auto object-contain sm:h-72"
-                />
+                @if ($volunteerImage)
+                    <img
+                        src="{{ asset('storage/' . $volunteerImage) }}"
+                        alt="Volunteer team illustration"
+                        class="h-64 w-auto object-contain sm:h-72"
+                    />
+                @else
+                    <img
+                        src="https://csspicker.dev/api/image/?q=volunteers+team&image_type=illustration"
+                        alt="Volunteer team illustration"
+                        class="h-64 w-auto object-contain sm:h-72"
+                    />
+                @endif
             </div>
             <div class="p-6 text-center lg:pr-12 lg:text-left">
                 <h2 class="text-2xl font-bold text-gray-900 sm:text-3xl">Make a Difference. Be a Volunteer!</h2>

@@ -10,7 +10,6 @@
                     </div>
                     <div>
                         <h1 class="text-lg font-bold text-rose-600">SkillConnect</h1>
-                        <p class="text-[10px] font-medium tracking-wider text-gray-500">Learn • Empower • Grow</p>
                     </div>
                 </div>
                 <p class="mt-4 text-sm leading-relaxed text-gray-600">

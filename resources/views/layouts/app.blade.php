@@ -11,11 +11,10 @@
 <body class="min-h-screen bg-white font-sans text-gray-800">
     @include('partials.header')
 
+    <script src="{{ asset('js/skillconnect.js') }}"></script>
+
     @yield('content')
 
     @include('partials.footer')
-
-    @stack('scripts')
-    <script src="{{ asset('js/skillconnect.js') }}"></script>
 </body>
 </html>
