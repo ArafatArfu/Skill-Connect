@@ -27,9 +27,9 @@
         </div>
 
         <nav class="hidden items-center gap-8 md:flex" id="mainNav">
-            <a href="{{ route('home') }}" class="text-sm font-medium transition-colors hover:text-rose-600 text-rose-600">
+            <a href="{{ route('home') }}" class="relative text-sm font-medium transition-colors hover:text-rose-600 text-rose-600">
                 Home
-                <span class="mt-1 block h-0.5 w-full rounded-full bg-rose-600"></span>
+                <span class="absolute -bottom-1 left-0 h-0.5 w-full rounded-full bg-rose-600"></span>
             </a>
             <a href="#programs" class="text-sm font-medium transition-colors hover:text-rose-600 text-gray-700">Programs</a>
             <a href="#courses" class="text-sm font-medium transition-colors hover:text-rose-600 text-gray-700">Courses</a>

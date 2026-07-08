@@ -1,4 +1,4 @@
-<div class="min-h-[calc(100vh-80px)] bg-rose-50/40 flex items-center justify-center px-4 py-12 sm:px-6 lg:px-8 hidden" id="authModal">
+<div class="fixed inset-0 z-50 min-h-screen bg-rose-50/40 flex items-center justify-center px-4 py-12 sm:px-6 lg:px-8 hidden" id="authModal">
     <div class="w-full max-w-4xl overflow-hidden rounded-3xl bg-white shadow-2xl grid lg:grid-cols-2">
         <div class="hidden lg:flex items-center justify-center bg-rose-600 p-10">
             <img

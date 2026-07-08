@@ -9,6 +9,8 @@
 
     @include('pages.sections.featured-programs')
 
+    @include('pages.sections.courses')
+
     @include('pages.sections.volunteer-cta')
 
     @include('pages.modals.auth-modal')

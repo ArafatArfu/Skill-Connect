@@ -32,13 +32,13 @@
                     <img
                         src="{{ asset('storage/' . $homeImage) }}"
                         alt="Students and volunteers learning together"
-                        class="relative z-10 h-auto w-full rounded-[3rem] rounded-bl-[3rem] rounded-br-[3rem] rounded-tl-[3rem] rounded-tr-none object-cover shadow-xl"
+                        class="relative z-10 h-auto w-full rounded-[3rem] rounded-tr-none object-cover shadow-xl"
                     />
                 @else
                     <img
                         src="https://csspicker.dev/api/image/?q=students+volunteer+laptop&image_type=photo"
                         alt="Students and volunteers learning together"
-                        class="relative z-10 h-auto w-full rounded-[3rem] rounded-bl-[3rem] rounded-br-[3rem] rounded-tl-[3rem] rounded-tr-none object-cover shadow-xl"
+                        class="relative z-10 h-auto w-full rounded-[3rem] rounded-tr-none object-cover shadow-xl"
                     />
                 @endif
             </div>
